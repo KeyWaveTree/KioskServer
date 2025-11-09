@@ -42,7 +42,7 @@ namespace KioskServer.Service
             }
         }
         
-        public Task<List<MenuCategoryDTO>?> GetCategoriesASync()
+        public Task<List<MenuCategoryDTO>> GetCategoriesASync()
         {
             return Task.FromResult(categoriesDTO);
         }

@@ -8,7 +8,7 @@ namespace KioskServer.Service
     public interface IMenuService
     {
         //모든 카테고리 목록을 가지고 온다.(DB를 위해 비동기 Task 정의)
-        Task<List<MenuCategoryDTO>?> GetCategoriesASync();
+        Task<List<MenuCategoryDTO>> GetCategoriesASync();
 
 
         //모든 상품 목록을 가지고 온다.(DB를 위해 비동기 Task 정의)

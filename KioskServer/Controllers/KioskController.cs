@@ -3,15 +3,15 @@ using KioskServer.DTO;
 using Microsoft.AspNetCore.Mvc;
 using System.Threading.Tasks;
 
-namespace KioskServer.Controllers
+namespace KioskServer.Controller
 {
     [ApiController]
     [Route("api/[controller]")] //url 주소를 api/kiosk가 되게끔 한다.
-    public class KioskContorller:ControllerBase
+    public class KioskController:ControllerBase
     {
         private readonly IMenuService? menuDataService;
 
-        public KioskContorller(IMenuService menuDataService)
+        public KioskController(IMenuService menuDataService)
         {
             this.menuDataService = menuDataService;
         }
